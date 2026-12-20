@@ -1,0 +1,58 @@
+% Slides for a talk, in 16:9.
+\documentclass[aspectratio=169]{beamer}
+
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usetheme{default}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}[frame number]
+
+\title{The Title of Your Talk}
+\author{Your Name}
+\institute{Your institution}
+\date{\today}
+
+\begin{document}
+
+\begin{frame}[plain]
+  \titlepage
+\end{frame}
+
+\begin{frame}{Outline}
+  \tableofcontents
+\end{frame}
+
+\section{The problem}
+\begin{frame}{One idea on each slide}
+  \begin{itemize}
+    \item Say why the problem matters.
+    \item<2-> Show one thing at a time.
+    \item<3-> Leave room on the slide.
+  \end{itemize}
+\end{frame}
+
+\section{The approach}
+\begin{frame}{Two columns}
+  \begin{columns}[T]
+    \begin{column}{0.48\textwidth}
+      Text on the left explains what is on the right.
+    \end{column}
+    \begin{column}{0.48\textwidth}
+      \begin{block}{Result}
+        \[ e^{i\pi} + 1 = 0 \]
+      \end{block}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\section{Conclusion}
+\begin{frame}{To remember}
+  \begin{enumerate}
+    \item The main result.
+    \item What comes next.
+  \end{enumerate}
+  \vfill
+  Questions? \texttt{you@example.com}
+\end{frame}
+
+\end{document}

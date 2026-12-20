@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "templates": [
+    {
+      "id": "thesis",
+      "name": "Thesis",
+      "description": "A book-length thesis: title page, abstract, contents, chapters in their own files, an appendix and a bibliography.",
+      "kind": "Thesis",
+      "main": "main.tex",
+      "author": "ofree",
+      "licence": "CC0-1.0"
+    },
+    {
+      "id": "article",
+      "name": "Research article",
+      "description": "Title, abstract, sections, a figure, a table, an equation and references.",
+      "kind": "Article",
+      "main": "main.tex",
+      "author": "ofree",
+      "licence": "CC0-1.0"
+    },
+    {
+      "id": "report",
+      "name": "Lab or project report",
+      "description": "A short report with a summary, method, results with a table, and a discussion.",
+      "kind": "Report",
+      "main": "main.tex",
+      "author": "ofree",
+      "licence": "CC0-1.0"
+    },
+    {
+      "id": "slides",
+      "name": "Slides",
+      "description": "A Beamer talk in 16:9: title, outline, text, columns, an equation and a closing slide.",
+      "kind": "Presentation",
+      "main": "main.tex",
+      "author": "ofree",
+      "licence": "CC0-1.0"
+    },
+    {
+      "id": "letter",
+      "name": "Letter",
+      "description": "A formal letter with sender, recipient, subject and signature.",
+      "kind": "Letter",
+      "main": "main.tex",
+      "author": "ofree",
+      "licence": "CC0-1.0"
+    }
+  ]
+}

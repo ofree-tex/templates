@@ -1,0 +1,30 @@
+% A formal letter.
+\documentclass[11pt,a4paper]{letter}
+
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{microtype}
+
+\signature{Your Name}
+\address{Your Street 1 \\ 12345 Your City}
+
+\begin{document}
+
+\begin{letter}{Recipient's Name \\ Their Street 2 \\ 67890 Their City}
+
+  \opening{Dear Recipient,}
+
+  \textbf{Subject: what this letter is about}
+
+  Say in the first paragraph why you are writing.
+
+  Give the details in the second, and what you would like to happen in the last.
+
+  \closing{Yours sincerely,}
+
+  \encl{A list of what is enclosed}
+
+\end{letter}
+
+\end{document}

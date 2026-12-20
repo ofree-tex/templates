@@ -1,0 +1,61 @@
+% A thesis. Fill in the title page below, then write in the files of chapters/.
+\documentclass[11pt,a4paper,oneside]{book}
+
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=3cm]{geometry}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage[style=authoryear,backend=biber]{biblatex}
+\usepackage[hidelinks]{hyperref}
+
+\addbibresource{references.bib}
+
+\newcommand{\thesistitle}{The Title of Your Thesis}
+\newcommand{\thesisauthor}{Your Name}
+\newcommand{\thesisdegree}{Doctor of Philosophy}
+\newcommand{\thesisplace}{Your University}
+\newcommand{\thesisdate}{Month Year}
+
+\begin{document}
+
+\frontmatter
+\begin{titlepage}
+  \centering
+  \vspace*{3cm}
+  {\huge\bfseries \thesistitle\par}
+  \vspace{2cm}
+  {\Large \thesisauthor\par}
+  \vfill
+  {\large A thesis submitted for the degree of\\[0.5ex] \thesisdegree\par}
+  \vspace{1.5cm}
+  {\large \thesisplace\par}
+  \vspace{0.5ex}
+  {\large \thesisdate\par}
+\end{titlepage}
+
+\chapter*{Abstract}
+\addcontentsline{toc}{chapter}{Abstract}
+Say in one page what the question is, what you did, what you found and why it matters.
+
+\chapter*{Acknowledgements}
+\addcontentsline{toc}{chapter}{Acknowledgements}
+Thank the people who helped.
+
+\tableofcontents
+
+\mainmatter
+\include{chapters/introduction}
+\include{chapters/method}
+\include{chapters/results}
+\include{chapters/conclusion}
+
+\appendix
+\include{chapters/appendix}
+
+\backmatter
+\printbibliography[heading=bibintoc]
+
+\end{document}

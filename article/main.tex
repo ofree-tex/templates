@@ -1,0 +1,66 @@
+% A research article.
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage[numbers]{natbib}
+\usepackage[hidelinks]{hyperref}
+
+\title{The Title of Your Article}
+\author{First Author\thanks{Your institution, \texttt{first@example.com}} \and Second Author}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+  The question, the method, the main result and what it means, in about 150 words.
+\end{abstract}
+
+\section{Introduction}
+Say what is known and what is missing. Cite earlier work as you go~\cite{knuth1984}.
+
+\section{Method}
+\begin{equation}
+  \label{eq:energy}
+  E(u) = \int_\Omega |\nabla u|^2 \, dx
+\end{equation}
+Equation~\eqref{eq:energy} is the quantity we minimise.
+
+\section{Results}
+Table~\ref{tab:scores} compares the two methods.
+
+\begin{table}[htbp]
+  \centering
+  \caption{Scores of both methods, with made-up numbers to replace.}
+  \label{tab:scores}
+  \begin{tabular}{lrr}
+    \toprule
+    Method & Precision & Recall \\
+    \midrule
+    Baseline & 0.71 & 0.64 \\
+    Ours & 0.83 & 0.79 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+% A figure: upload the file, then remove the percent signs.
+% \begin{figure}[htbp]
+%   \centering
+%   \includegraphics[width=0.8\linewidth]{figures/plot.pdf}
+%   \caption{What the figure shows.}
+%   \label{fig:plot}
+% \end{figure}
+
+\section{Conclusion}
+What the reader should remember.
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\end{document}
